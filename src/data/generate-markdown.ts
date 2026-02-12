@@ -8,8 +8,7 @@ import {
 	type Category,
 	type FilterState,
 	type Place,
-	type ProximityLevel,
-} from "./types";
+ } from "./types";
 
 function filterPlaces(filters: FilterState): Place[] {
 	return places.filter((place) => {

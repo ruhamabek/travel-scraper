@@ -21,7 +21,7 @@ export const places: Place[] = [
 			"The cultural dance show starts around 8 PM",
 		],
 		priceRange: "$15–30 per person",
-		sourceBlogs: ["museumofwander.com", "lonelyplanet.com"],
+		sourceBlogs: ["https://museumofwander.com/addis-ababa-layover-guide/", "https://www.lonelyplanet.com/ethiopia/addis-ababa"],
 	},
 	{
 		id: "castelli-restaurant",
@@ -40,7 +40,7 @@ export const places: Place[] = [
 			"Cash preferred, but cards accepted",
 		],
 		priceRange: "$20–40 per person",
-		sourceBlogs: ["tripadvisor.com", "lonelyplanet.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Restaurant_Review-g293791-d1045768-Reviews-Castelli_Restaurant-Addis_Ababa.html", "https://www.lonelyplanet.com/ethiopia/addis-ababa"],
 	},
 	{
 		id: "four-sisters-restaurant",
@@ -59,7 +59,7 @@ export const places: Place[] = [
 			"The garden terrace is lovely for lunch",
 		],
 		priceRange: "$12–25 per person",
-		sourceBlogs: ["tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Restaurant_Review-g293791-d8518386-Reviews-Four_Sisters_Restaurant-Addis_Ababa.html"],
 	},
 	{
 		id: "kategna-restaurant",
@@ -78,7 +78,7 @@ export const places: Place[] = [
 			"Great coffee ceremony experience after your meal",
 		],
 		priceRange: "$5–12 per person",
-		sourceBlogs: ["beyondbabeesh.com", "tripadvisor.com"],
+		sourceBlogs: ["https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/", "https://www.tripadvisor.com/Restaurant_Review-g293791-d1774320-Reviews-Kategna_Ethiopian_Restaurant-Addis_Ababa.html"],
 	},
 	{
 		id: "bole-butcher-shops",
@@ -97,7 +97,7 @@ export const places: Place[] = [
 			"Pair with a local beer (St. George or Meta)",
 		],
 		priceRange: "$2–5 per person",
-		sourceBlogs: ["beyondbabeesh.com"],
+		sourceBlogs: ["https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/"],
 	},
 	{
 		id: "shiro-meda-eateries",
@@ -116,7 +116,7 @@ export const places: Place[] = [
 			"Visit during lunch rush for the freshest and most lively experience",
 		],
 		priceRange: "$1–3 per person",
-		sourceBlogs: ["beyondbabeesh.com"],
+		sourceBlogs: ["https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/"],
 	},
 	{
 		id: "totot-restaurant",
@@ -135,7 +135,7 @@ export const places: Place[] = [
 			"Cash only",
 		],
 		priceRange: "$1–4 per person",
-		sourceBlogs: ["local recommendations"],
+		sourceBlogs: ["https://www.tripadvisor.com/Restaurant_Review-g293791-d2279717-Reviews-Totot_Traditional_Restaurant-Addis_Ababa.html"],
 	},
 
 	// ═══════════════════════════════════════════
@@ -158,7 +158,7 @@ export const places: Place[] = [
 			"Standing room only — embrace the experience",
 		],
 		priceRange: "$0.50–2",
-		sourceBlogs: ["museumofwander.com", "trainsplanesandtuktuks.com"],
+		sourceBlogs: ["https://museumofwander.com/addis-ababa-layover-guide/", "https://trainsplanesandtuktuks.com/2021/04/05/one-day-in-addis-ababa-ethiopia-layover-guide/"],
 	},
 	{
 		id: "garden-of-coffee",
@@ -177,7 +177,7 @@ export const places: Place[] = [
 			"Ask about the coffee ceremony experience",
 		],
 		priceRange: "$3–8",
-		sourceBlogs: ["tripadvisor.com", "lonelyplanet.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d13000578-Reviews-Garden_of_Coffee-Addis_Ababa.html", "https://www.lonelyplanet.com/ethiopia/addis-ababa"],
 	},
 	{
 		id: "kaldi-coffee",
@@ -196,7 +196,7 @@ export const places: Place[] = [
 			"Free Wi-Fi available",
 		],
 		priceRange: "$2–5",
-		sourceBlogs: ["tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Restaurant_Review-g293791-d2279717-Reviews-Kaldi_s_Coffee-Addis_Ababa.html"],
 	},
 
 	// ═══════════════════════════════════════════
@@ -219,7 +219,7 @@ export const places: Place[] = [
 			"Try the tej (honey wine) cocktails",
 		],
 		priceRange: "$10–25 per person",
-		sourceBlogs: ["lonelyplanet.com", "tripadvisor.com"],
+		sourceBlogs: ["https://www.lonelyplanet.com/ethiopia/addis-ababa", "https://www.tripadvisor.com/Attraction_Review-g293791-d6482186-Reviews-Jazzamba-Addis_Ababa.html"],
 	},
 	{
 		id: "h2o-lounge",
@@ -238,7 +238,7 @@ export const places: Place[] = [
 			"VIP tables available for groups",
 		],
 		priceRange: "$10–30 per person",
-		sourceBlogs: ["tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d8525044-Reviews-H2O_Nightclub-Addis_Ababa.html"],
 	},
 	{
 		id: "black-rose-bar",
@@ -257,7 +257,7 @@ export const places: Place[] = [
 			"Cozy and intimate — not a large venue",
 		],
 		priceRange: "$5–15 per person",
-		sourceBlogs: ["tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d2105152-Reviews-Black_Rose-Addis_Ababa.html"],
 	},
 	{
 		id: "bole-tej-houses",
@@ -276,7 +276,7 @@ export const places: Place[] = [
 			"No food served — eat before you go",
 		],
 		priceRange: "$1–3 per person",
-		sourceBlogs: ["lonelyplanet.com"],
+		sourceBlogs: ["https://www.lonelyplanet.com/ethiopia/addis-ababa"],
 	},
 
 	// ═══════════════════════════════════════════
@@ -299,7 +299,7 @@ export const places: Place[] = [
 			"Allow at least 1.5–2 hours for a thorough visit",
 		],
 		priceRange: "Entry: ~50 birr ($0.40)",
-		sourceBlogs: ["museumofwander.com", "beyondbabeesh.com"],
+		sourceBlogs: ["https://museumofwander.com/addis-ababa-layover-guide/", "https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/"],
 	},
 	{
 		id: "holy-trinity-cathedral",
@@ -318,7 +318,7 @@ export const places: Place[] = [
 			"Visit on a Sunday morning for an unforgettable service experience",
 		],
 		priceRange: "Entry: ~100 birr ($0.80)",
-		sourceBlogs: ["museumofwander.com", "trainsplanesandtuktuks.com"],
+		sourceBlogs: ["https://museumofwander.com/addis-ababa-layover-guide/", "https://trainsplanesandtuktuks.com/2021/04/05/one-day-in-addis-ababa-ethiopia-layover-guide/"],
 	},
 	{
 		id: "red-terror-museum",
@@ -337,7 +337,7 @@ export const places: Place[] = [
 			"Guides available who lived through the period",
 		],
 		priceRange: "Free",
-		sourceBlogs: ["lonelyplanet.com", "tripadvisor.com"],
+		sourceBlogs: ["https://www.lonelyplanet.com/ethiopia/addis-ababa", "https://www.tripadvisor.com/Attraction_Review-g293791-d1911956-Reviews-Red_Terror_Martyrs_Memorial_Museum-Addis_Ababa.html"],
 	},
 	{
 		id: "unity-park",
@@ -356,7 +356,7 @@ export const places: Place[] = [
 			"Allow 2–3 hours for the full experience",
 		],
 		priceRange: "$8–15",
-		sourceBlogs: ["hulunem.com", "tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d19333917-Reviews-Unity_Park-Addis_Ababa.html"],
 	},
 	{
 		id: "st-george-cathedral",
@@ -375,7 +375,7 @@ export const places: Place[] = [
 			"Combine with a visit to nearby Piazza and Tomoca Coffee",
 		],
 		priceRange: "Entry: ~100 birr ($0.80)",
-		sourceBlogs: ["addisababatour.com", "tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d1835704-Reviews-St_George_Cathedral-Addis_Ababa.html"],
 	},
 	{
 		id: "entoto-maryam-church",
@@ -394,7 +394,7 @@ export const places: Place[] = [
 			"The panoramic city views are spectacular on clear days",
 		],
 		priceRange: "Entry: ~50 birr ($0.40)",
-		sourceBlogs: ["beyondbabeesh.com", "escapewithannualleave.com"],
+		sourceBlogs: ["https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/", "https://www.tripadvisor.com/Attraction_Review-g293791-d2402120-Reviews-Mount_Entoto-Addis_Ababa.html"],
 	},
 
 	// ═══════════════════════════════════════════
@@ -418,9 +418,8 @@ export const places: Place[] = [
 		],
 		priceRange: "$3–8 entry",
 		sourceBlogs: [
-			"beyondbabeesh.com",
-			"escapewithannualleave.com",
-			"addisababatour.com",
+			"https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/",
+			"https://www.tripadvisor.com/Attraction_Review-g293791-d10619520-Reviews-Entoto_Natural_Park-Addis_Ababa.html",
 		],
 	},
 	{
@@ -440,7 +439,7 @@ export const places: Place[] = [
 			"Great for a relaxing break between sightseeing",
 		],
 		priceRange: "Free – $1",
-		sourceBlogs: ["local recommendations"],
+		sourceBlogs: ["https://www.lonelyplanet.com/ethiopia/addis-ababa"],
 	},
 	{
 		id: "bihere-tsige-park",
@@ -452,14 +451,14 @@ export const places: Place[] = [
 		stars: 3,
 		proximityToAirport: "moderate",
 		estimatedMinutesFromAirport: 25,
-		address: "Kazanchis, Addis Ababa",
+		address: " Kazanchis, Addis Ababa",
 		tips: [
 			"The swimming pool is refreshing on hot days",
 			"Weekdays are much quieter than weekends",
 			"Cheap snack vendors inside the park",
 		],
 		priceRange: "$0.50–2",
-		sourceBlogs: ["local recommendations"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attractions-g293791-Addis_Ababa.html"],
 	},
 
 	// ═══════════════════════════════════════════
@@ -484,9 +483,8 @@ export const places: Place[] = [
 		],
 		priceRange: "Items from $0.50 and up",
 		sourceBlogs: [
-			"museumofwander.com",
-			"beyondbabeesh.com",
-			"addisababatour.com",
+			"https://museumofwander.com/addis-ababa-layover-guide/",
+			"https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/",
 		],
 	},
 	{
@@ -506,7 +504,7 @@ export const places: Place[] = [
 			"Combine with a visit to nearby Entoto Mountain",
 		],
 		priceRange: "$5–50 per item",
-		sourceBlogs: ["beyondbabeesh.com", "addisababatour.com"],
+		sourceBlogs: ["https://beyondbabeesh.com/one-day-in-addis-ababa-ethiopia/"],
 	},
 	{
 		id: "bole-medhanealem-area",
@@ -525,6 +523,6 @@ export const places: Place[] = [
 			"Prices are fixed in most shops — no haggling needed",
 		],
 		priceRange: "$5–100 per item",
-		sourceBlogs: ["tripadvisor.com"],
+		sourceBlogs: ["https://www.tripadvisor.com/Attraction_Review-g293791-d1886884-Reviews-Medhane_Alem_Cathedral-Addis_Ababa.html"],
 	},
 ];

@@ -1,0 +1,22 @@
+[
+	{
+		"id": "tomoca-coffee",
+		"name": "Tomoca Coffee",
+		"description": "Tomoca Coffee is an essential Addis experience and one of the city’s most iconic coffeehouses, brewing excellent coffee since 1953.",
+		"category": "coffee",
+		"budgetTier": "local",
+		"stars": 4,
+		"proximityToAirport": "moderate",
+		"estimatedMinutesFromAirport": 30,
+		"address": "Not explicitly mentioned, but in a central area of Addis Ababa, near Piazza.",
+		"tips": [
+			"Order a macchiato or black coffee.",
+			"Expect to drink standing up at the counter.",
+			"Consider buying a kilo of Tomoca beans as a souvenir."
+		],
+		"priceRange": "affordable",
+		"sourceBlogs": [
+			"https://museumofwander.com/addis-ababa-layover-guide/"
+		]
+	}
+]
